@@ -6,7 +6,7 @@ Hands-on systems engineer & technical lead (teams up to 11 engineers) building d
 
 ### Flagship Open-Source Systems
 
-#### 1. [`light`](https://github.com/xdcsystems/light) — Autonomous Local-First Smart Home Ecosystem (*"Butler" / «Дворецкий»*)
+#### 1. [`light`](https://github.com/xdcsystems/light) — Autonomous Local-First Smart Home Ecosystem (*"Butler"*)
 A 100% offline, zero-cloud, serverless DIY smart-home prototype (first iteration: adaptive lighting) intentionally engineered across **three distinct hardware tiers** to benchmark both engineering complexity and real BOM cost:
 - **Tier 1 — Real-Time MCU (`light_sensor/`):** ESP32 (ESP-IDF 6.0.2) + BH1750 ambient light node (POSIX/Stub testable), strictly **zero dynamic/static allocation and zero raw pointers**.
 - **Tier 2 — Router-Resident Hub (`light_control/`):** Runs directly on an inexpensive OpenWrt 23.05 MIPS router (TP-Link TL-WDR4300 v1) with **LuCI Web GUI** (`luci-app-light-control`), UBus/UCI, scene scheduler, brightness curves, deterministic `uloop` shutdown, and native **local Tuya v3.3** (AES-128-ECB + CRC32, zero cloud).
@@ -33,4 +33,4 @@ I operate a structured, multi-model AI engineering pipeline designed for safety-
 ### Communication
 > **Async-first engineering communication (Email / GitHub Issues / RFCs).** Written specifications and technical threads are preferred for zero-ambiguity decisions across time zones.
 
-📫 **Contact:** `xdcsystems@gmail.com` · Open to **Remote B2B / Principal C++ / Technical Leadership & Architecture Audits**.
+📫 **Contact:** [`xdcsystems@gmail.com`](mailto:xdcsystems@gmail.com) · Open to **Remote B2B / Principal C++ / Technical Leadership & Architecture Audits**.
